@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" fill="#eef1f6"/>
+<rect x="0" y="0" width="1440" height="96" rx="0" fill="#ffffff"/>
+<circle cx="40" cy="48" r="14" fill="#334155"/>
+<text x="68" y="44" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">Brightfield</text>
+<text x="68" y="68" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Ad Campaign Tracker</text>
+<text x="1400" y="54" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600" text-anchor="end">Santiago · CLP</text>
+<text x="36" y="140" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="start">ACTIVE</text>
+<text x="328" y="140" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="end">3</text>
+<rect x="28" y="164" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="28" y="164" width="6" height="152" rx="3" fill="#334155"/>
+<text x="50" y="200" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Mateo Pereira</text>
+<text x="50" y="228" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Matter</text>
+<text x="50" y="276" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">CLP 2,904</text>
+<text x="50" y="298" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Santiago</text>
+<rect x="28" y="332" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="28" y="332" width="6" height="152" rx="3" fill="#c6cacf"/>
+<text x="50" y="368" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Sofia Silva</text>
+<text x="50" y="396" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Account</text>
+<text x="50" y="444" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">CLP 2,928</text>
+<text x="50" y="466" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Santiago</text>
+<rect x="28" y="500" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="28" y="500" width="6" height="152" rx="3" fill="#c6cacf"/>
+<text x="50" y="536" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Camila Pereira</text>
+<text x="50" y="564" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Payer</text>
+<text x="50" y="612" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">CLP 2,952</text>
+<text x="50" y="634" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Santiago</text>
+<rect x="28" y="668" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="28" y="668" width="6" height="152" rx="3" fill="#c6cacf"/>
+<text x="50" y="704" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Andre Silva</text>
+<text x="50" y="732" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Role title</text>
+<text x="50" y="780" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">CLP 2,976</text>
+<text x="50" y="802" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Santiago</text>
+<text x="388" y="140" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="start">WAITING</text>
+<text x="680" y="140" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="end">4</text>
+<rect x="380" y="164" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="380" y="164" width="6" height="152" rx="3" fill="#334155"/>
+<text x="402" y="200" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Lucia Pereira</text>
+<text x="402" y="228" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Account</text>
+<text x="402" y="276" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">CLP 2,915</text>
+<text x="402" y="298" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Santiago</text>
+<rect x="380" y="332" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="380" y="332" width="6" height="152" rx="3" fill="#c6cacf"/>
+<text x="402" y="368" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Diego Silva</text>
+<text x="402" y="396" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Payer</text>
+<text x="402" y="444" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">CLP 2,939</text>
+<text x="402" y="466" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Santiago</text>
+<rect x="380" y="500" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="380" y="500" width="6" height="152" rx="3" fill="#c6cacf"/>
+<text x="402" y="536" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Valentina Pereira</text>
+<text x="402" y="564" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Role title</text>
+<text x="402" y="612" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">CLP 2,963</text>
+<text x="402" y="634" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Santiago</text>
+<rect x="380" y="668" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="380" y="668" width="6" height="152" rx="3" fill="#c6cacf"/>
+<text x="402" y="704" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Noah Silva</text>
+<text x="402" y="732" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Item</text>
+<text x="402" y="780" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">CLP 2,987</text>
+<text x="402" y="802" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Santiago</text>
+<text x="740" y="140" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="start">BILLED</text>
+<text x="1032" y="140" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="end">5</text>
+<rect x="732" y="164" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="732" y="164" width="6" height="152" rx="3" fill="#334155"/>
+<text x="754" y="200" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Isabella Pereira</text>
+<text x="754" y="228" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Payer</text>
+<text x="754" y="276" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">CLP 2,926</text>
+<text x="754" y="298" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Santiago</text>
+<rect x="732" y="332" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="732" y="332" width="6" height="152" rx="3" fill="#c6cacf"/>
+<text x="754" y="368" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Leo Silva</text>
+<text x="754" y="396" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Role title</text>
+<text x="754" y="444" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">CLP 2,950</text>
+<text x="754" y="466" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Santiago</text>
+<rect x="732" y="500" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="732" y="500" width="6" height="152" rx="3" fill="#c6cacf"/>
+<text x="754" y="536" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Maya Pereira</text>
+<text x="754" y="564" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Item</text>
+<text x="754" y="612" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">CLP 2,974</text>
+<text x="754" y="634" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Santiago</text>
+<rect x="732" y="668" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="732" y="668" width="6" height="152" rx="3" fill="#c6cacf"/>
+<text x="754" y="704" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Owen Silva</text>
+<text x="754" y="732" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Owner</text>
+<text x="754" y="780" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">CLP 2,998</text>
+<text x="754" y="802" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Santiago</text>
+<text x="1092" y="140" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="start">FILED</text>
+<text x="1384" y="140" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="end">6</text>
+<rect x="1084" y="164" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="1084" y="164" width="6" height="152" rx="3" fill="#334155"/>
+<text x="1106" y="200" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Mateo Pereira</text>
+<text x="1106" y="228" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Role title</text>
+<text x="1106" y="276" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">CLP 2,937</text>
+<text x="1106" y="298" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Santiago</text>
+<rect x="1084" y="332" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="1084" y="332" width="6" height="152" rx="3" fill="#c6cacf"/>
+<text x="1106" y="368" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Sofia Silva</text>
+<text x="1106" y="396" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Item</text>
+<text x="1106" y="444" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">CLP 2,961</text>
+<text x="1106" y="466" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Santiago</text>
+<rect x="1084" y="500" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="1084" y="500" width="6" height="152" rx="3" fill="#c6cacf"/>
+<text x="1106" y="536" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Camila Pereira</text>
+<text x="1106" y="564" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Owner</text>
+<text x="1106" y="612" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">CLP 2,985</text>
+<text x="1106" y="634" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Santiago</text>
+<rect x="1084" y="668" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="1084" y="668" width="6" height="152" rx="3" fill="#c6cacf"/>
+<text x="1106" y="704" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Andre Silva</text>
+<text x="1106" y="732" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Matter</text>
+<text x="1106" y="780" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">CLP 3,009</text>
+<text x="1106" y="802" fill="#334155" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Santiago</text>
+</svg>
